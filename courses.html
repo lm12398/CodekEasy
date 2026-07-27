@@ -1,0 +1,92 @@
+<html>
+
+<head>
+  <title>Courses</title>
+  <link rel="stylesheet" href="styles2.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo"><img src="lo.png" alt="Description of image"></div>
+    <nav class="navbar">
+      <a href="home.html">Home</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="courses.html">Courses</a>
+      <a href="cart.html"><img src="shopping-cart (2).png" alt="Description of image"></a>
+      <a href="signin.html"><img src="user-icon.png" alt="Description of image">Sign In</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Courses</h1>
+    <div class="courses-container">
+      <div class="feature">
+        <img src="java_ic.png" alt="Image of java Course">
+        <h2>java Course</h2>
+        <p>Learn Java basics and object-oriented programming.</p>
+        <p>Price: 120 SAR</p>
+        <button onclick="addToCart('java Course', 120)" >Add to Cart</button>
+      </div>
+      <div class="feature">
+        <img src="python_ic.png" alt="Image of python Course">
+        <h2>Python Course</h2>
+        <p>Master Python for data analysis and automation.</p>
+        <p>Price: 150 SAR</p>
+        <button onclick="addToCart('Python Course', 150)">Add to Cart</button>
+      </div>
+      <div class="feature">
+        <img src="sql_ic.png" alt="Image of sql Course">
+        <h2>SQL Course</h2>
+        <p>Manage and query databases with SQL.</p>
+        <p>Price: 98 SAR</p>
+        <button onclick="addToCart('SQL Course', 98)">Add to Cart</button>
+      </div>
+    </div>
+  </br>
+      <div class="courses-container">
+      <div class="feature">
+        <img src="html2_ic.jpg" alt="Image of  html Course">
+        <h2>HTML Course</h2>
+        <p>Learn to build websites using HTML, CSS, and JavaScript.</p>
+        <p>Price: 130 SAR</p>
+        <button onclick="addToCart('HTML Course', 130)">Add to Cart</button>
+      </div>
+      <div class="feature">
+        <img src="cicon.png" alt="Image of C# Course">
+        <h2>C# Course</h2>
+        <p>Develop games and apps with C# and .NET.</p>
+        <p>Price: 140 SAR</p>
+        <button onclick="addToCart('C# Course', 140)">Add to Cart</button>
+      </div>
+      <div class="feature">
+        <img src="swift_ic.png" alt="Image of Swift Course">
+        <h2>Swift Course</h2>
+        <p>Create iOS apps with Swift programming.</p>
+        <p>Price: 100 SAR</p>
+        <button onclick="addToCart('Swift Course', 100)">Add to Cart</button>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <p> 2024 CodekEasy. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function addToCart(courseName, price) {
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        
+        cart.push({ name: courseName, price: price });
+
+        localStorage.setItem('cart', JSON.stringify(cart));
+
+        alert(`${courseName} Added to cart!`);
+    }
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+<html>
+<head>
+  <title>Home</title>
+  <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+
+<header>
+    <div class="logo"><img src="lo.png" alt="Description of image"></div>      
+  <nav class="navbar">
+    <a href="home.html">Home</a>
+    <a href="aboutus.html">About Us</a>
+    <a href="courses.html">Courses</a>
+    <a href="cart.html"><img src="shopping-cart (2).png" alt="Description of image"></a>
+    <a href="signin.html"><img src="user-icon.png" alt="Description of image">Sign In</a>
+  </nav>
+</header>
+
+<main>
+  <section class="welcome-section">
+    <h1>Welcome to Our Learning Platform</h1>
+    <h3 id="intro-text">With our platform, you'll unlock the skills to create amazing things!</h3>
+   <button onclick="changeColor()">Click the button to discover</button>
+    <img src="lo2.png" alt="CodekEasy">
+    <h3>What is CodekEasy?</h3>
+    <p>At CodekEasy, we provide high-quality online courses designed to help you achieve your learning goals</p>
+    <p> whether you're a beginner or looking to advance your skills.</p>
+   </br>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <img src="online-support.png" alt="Learn Coding Anywhere">
+      <h3>Learn Coding Anywhere</h3>
+        <ul>
+          <li>Access programming courses online anytime, anywhere.</li>
+          <li>Learn coding from any device, whether it's a laptop, tablet, or smartphone.</li>
+        </ul>
+    </div>
+    <div class="feature">
+      <img src="yy.png" alt="Comprehensive Programming Tracks">
+      <h3>Comprehensive Programming Tracks</h3>
+      <ul>
+        <li>Explore courses in various programming languages and technologies.</li>
+        <li>Find tracks for all skill levels, from beginners to experienced coders.</li>
+      </ul>
+    </div>
+    <div class="feature">
+      <img src="online-shopping.jpg" alt="Affordable Programming Courses">
+      <h3>Affordable Programming Courses</h3>
+      <ul>
+        <li>Learn coding at competitive prices without compromising quality.</li>
+        <li>Enjoy discounts and offers on selected programming courses.</li>
+      </ul>
+    </div>
+ </section>
+ 
+  <section class="call-to-action">
+   <h3>Ready to Begin Your Journey?</h3>
+   <button onclick="location.href='signin.html'">Start Now</button>
+   <label for="bg-color">Choose Background Color:</label>
+   <input type="color" id="bg-color" onchange="changeBackgroundColor()">
+  </section>
+</main>
+
+<script>
+  function changeColor() {
+    document.getElementById("intro-text").style.color = "#5a61b3";
+  }
+  function changeBackgroundColor() {
+      const color = document.getElementById('bg-color').value;
+      document.body.style.backgroundColor = color;
+  }
+</script>
+
+<footer>
+  <p> 2024 CodekEasy. All rights reserved.</p>
+</footer>
+
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+
+<header>
+    <div class="logo"><img src="lo.png" alt="Description of image"></div>
+  <nav class="navbar">
+    <a href="home.html">Home</a>
+    <a href="aboutus.html">About Us</a>
+    <a href="courses.html">Courses</a>
+    <a href="cart.html"><img src="shopping-cart (2).png" alt="Description of image"></a>
+    <a href="signin.html"><img src="user-icon.png" alt="Description of image">Sign In</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Shopping Cart</h1>
+  <ul id="cart-items"></ul>
+  <button id="clear-cart" onclick="clearCart()">Clear Cart</button>
+</main>
+
+<footer>
+  <p> 2024 CodekEasy. All rights reserved.</p>
+</footer>
+
+<script>
+  function displayCart() {
+      const cartItems = JSON.parse(localStorage.getItem('cart')) || [];
+      const cartList = document.getElementById('cart-items');
+      
+      cartList.innerHTML = "";
+
+      cartItems.forEach(item => {
+          const listItem = document.createElement('li');
+          listItem.textContent = `${item.name} ${item.price} SAR`;
+          cartList.appendChild(listItem);
+      });
+  }
+
+  function clearCart() {
+        localStorage.removeItem('cart');
+        const cartList = document.getElementById('cart-items');
+        cartList.innerHTML = "";
+
+    }
+  displayCart();
+</script>
+
+
+</body>
+</html>
